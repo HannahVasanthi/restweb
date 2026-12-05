@@ -1,0 +1,98 @@
+
+body
+{
+    margin: 0;
+    background-image: url(hotel-bg.png);
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header
+{    
+    display: flex; 
+    position: fixed;
+    justify-content: space-evenly;
+    padding: 2%;
+    background-color: rgb(17, 19, 19);
+    color: black;
+    width: 100%;
+    box-sizing: border-box;
+    top: 0;
+    left: 0;
+}
+a
+{
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+}
+a:hover
+{
+    color: blue;
+}
+.content
+{
+    text-align: center;
+    color: aliceblue;
+    padding: 100px 20px 60px;
+}
+h1
+{
+
+    font-size: 50px;
+
+}
+h2
+{
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    padding-top: 100px;
+    margin: 0;
+}
+
+.parent-card
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 20px 80px;
+}
+
+.card
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid white;
+    background: rgb(112, 89, 93);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.card img
+{
+    width: 160px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card-child2
+{
+    text-align: center;
+}
+footer
+{
+    position: fixed;
+    text-align: center;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color:  rgb(17, 19, 19);
+    color: rgb(209, 194, 194);
+    font-family:"Times New Roman";
+
+}
